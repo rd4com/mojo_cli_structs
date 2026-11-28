@@ -1,0 +1,9 @@
+.pixi/
+pixi.lock
+__pycache__/
+.DS_Store
+
+# Toolkits are not tracked by this repository, except the example.
+# A toolkit folder can have its own git if user want to.
+toolkits/*
+!toolkits/example/
